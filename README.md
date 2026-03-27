@@ -18,7 +18,7 @@ https://book.getfoundry.sh/
 ### Init
 
 ```shell
-$ forge init {name} --no-commit
+$ forge init {name}
 ```
 
 ### Build
